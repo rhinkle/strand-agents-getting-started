@@ -4,7 +4,7 @@ Custom agent on your desktop using Ollama and the Strand SDK. This example demon
 
 ## What are Agents and LLMs?
 
-TLDR; Agents run tools and use LLMs to decide which tools to run and what to say. Agents can make many requests to llms until the goal is achived. In this demo, we will create a simple agent that can respond to user input using a local language model hosted with Ollama. The agent will be able to understand user queries and generate appropriate responses based on the capabilities of the language model.
+TLDR; Agents run tools and use LLMs to decide which tools to run and what to say. Agents can make many requests to llms until the goal is achieved. In this demo, we will create a simple agent that can respond to user input using a local language model hosted with Ollama. The agent will be able to understand user queries and generate appropriate responses based on the capabilities of the language model.
 
 Agents are autonomous programs that can perform tasks, make decisions, and interact with users or other systems. In this demo, we will create a simple agent that can respond to user input using a local language model hosted with Ollama.
 
